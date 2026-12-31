@@ -19,9 +19,23 @@ Selected merged contributions across upstream projects:
 - **WPF UI** — Fixed dynamic style binding, pre-22H1 `WindowBackdrop` handling, and control issues ([#840](https://github.com/lepoco/wpfui/pull/840), [#750](https://github.com/lepoco/wpfui/pull/750), [#638](https://github.com/lepoco/wpfui/pull/638)).
 - **Semi.Avalonia & Nodify** — Extracted background color resources and updated default `Expander` width ([#396](https://github.com/irihitech/Semi.Avalonia/pull/396), [#400](https://github.com/irihitech/Semi.Avalonia/pull/400)), and added vertical connector centering in Nodify ([#67](https://github.com/miroiu/nodify/pull/67)).
 
+## Tech
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/csharp.svg" height="26" alt="C#" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/dotnet.svg" height="26" alt=".NET" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/cpp.svg" height="26" alt="C++" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/rust.svg" height="26" alt="Rust" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/java.svg" height="26" alt="Java" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/typeScript.svg" height="26" alt="TypeScript" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/js.svg" height="26" alt="JavaScript" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/shell.svg" height="26" alt="Shell" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/git.svg" height="26" alt="Git" />
+</p>
+
 ## Status
 
-![Profile Views](https://komarev.com/ghpvc/?username=Maklith&label=Profile+Views&color=2ea44f&style=flat)
+![Moe Counter](https://count.getloli.com/get/@Maklith?theme=rule34)
 
 <p>
   <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Maklith&theme=transparent" alt="Maklith GitHub stats" />
