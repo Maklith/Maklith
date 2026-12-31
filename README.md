@@ -23,12 +23,14 @@ Selected merged contributions across upstream projects:
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/csharp.svg" height="26" alt="C#" />
-  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/dotnet.svg" height="26" alt=".NET" />
+  <img src="https://skillicons.dev/icons?i=dotnet" height="26" alt=".NET" />
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/cpp.svg" height="26" alt="C++" />
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/rust.svg" height="26" alt="Rust" />
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/java.svg" height="26" alt="Java" />
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/typeScript.svg" height="26" alt="TypeScript" />
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/js.svg" height="26" alt="JavaScript" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/nodejs.svg" height="26" alt="Node.js" />
+  <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/sqlite.svg" height="26" alt="SQLite" />
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/shell.svg" height="26" alt="Shell" />
   <img src="https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets/icons/files/git.svg" height="26" alt="Git" />
 </p>
